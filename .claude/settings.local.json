@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter doctor *)",
+      "Bash(flutter pub *)",
+      "Bash(flutter devices *)",
+      "Bash(flutter run *)",
+      "Bash(flutter analyze *)"
+    ]
+  },
+  "outputStyle": "Proactive",
+  "prefersReducedMotion": false
+}
